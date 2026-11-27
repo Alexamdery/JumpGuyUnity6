@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2049249227375682715}
   - component: {fileID: 7066042860165471229}
   - component: {fileID: 2890363954584360791}
-  - component: {fileID: 8002045754492650200}
+  - component: {fileID: 5421317780597574471}
   m_Layer: 0
   m_Name: Ground
   m_TagString: Ground
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 20.024166, y: 1}
   m_EdgeRadius: 0
---- !u!114 &8002045754492650200
+--- !u!114 &5421317780597574471
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,9 +148,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 8606694657875197075}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6dd72a1de5c0a9246a01e202268c7496, type: 3}
+  m_Script: {fileID: 11500000, guid: 19d0e1398cf03a342bd99c7febc8165a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ScrollingObject
+  m_EditorClassIdentifier: Assembly-CSharp::RepeatingScrollingObject
   scrollSpeed: -5
   minXValue: -20
   maxXValue: 20
