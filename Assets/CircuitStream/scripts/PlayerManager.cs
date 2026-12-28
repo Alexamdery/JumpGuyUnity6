@@ -18,11 +18,14 @@ public class PlayerManager : MonoBehaviour
 
     public void Jump()
     {
-        if (playerAnimator.GetBool("isGrounded"))
+        if (playerAnimator != null)
         {
-            playerAnimator.SetTrigger("Jump");
-            playerRigidbody.AddForceY(jumpStrength);
-            playerAnimator.SetBool("isGrounded", false);
+            if (playerAnimator.GetBool("isGrounded"))
+            {
+                playerAnimator.SetTrigger("Jump");
+                playerRigidbody.AddForceY(jumpStrength);
+                playerAnimator.SetBool("isGrounded", false);
+            }
         }
     }
 }

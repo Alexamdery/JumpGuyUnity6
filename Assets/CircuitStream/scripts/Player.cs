@@ -19,7 +19,7 @@ public class Player : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Obstacle"))
         {
-            Destroy(gameObject);
+            GameManager.stopGame();
         }
     }
 }
